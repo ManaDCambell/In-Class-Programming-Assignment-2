@@ -7,10 +7,10 @@ html{
     justify-content: center;
 }
 body {
-    border: 3px solid orange;
+    border: 2px solid orange;
     font-family: Arial, sans-serif;
     text-align: center;
-    height: 98vh;
+    height: 99vh;
     width: 80%;
 }
 
@@ -18,9 +18,16 @@ body {
     height: 10%;
     width: 100%;
 }
-.header p {
-    height: 50%;
+.header div {
+    display: flex; 
+    justify-content: center;
+    height: 40%;
     width: 100%;
+}
+p {
+    border: 2px solid orange;
+    height: 100%;
+    width: 80%;
 }
 
 .buttons {
